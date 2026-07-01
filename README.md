@@ -1,0 +1,1 @@
+# SkillSync---AI-Powered-Internship-Academic-Portal
